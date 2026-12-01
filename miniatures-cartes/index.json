@@ -1,0 +1,1062 @@
+[
+ {
+  "page": "curiosites",
+  "titre": "Alexis Trotteur",
+  "fichier": "alexis-trotteur.jpg",
+  "statut": "aucune couverture retrouvée",
+  "source": null,
+  "cadrage": null,
+  "note": "Aucune couverture composée (longue Facebook seulement). Piste : photo réelle d'Alexis Lapointe c. 1923 — production/alexis-trotteur/images/alexis-lapointe-c1923-shlsj.jpg — ou image du post Facebook à récupérer.",
+  "taille": 35510
+ },
+ {
+  "page": "legendes",
+  "titre": "Jos Montferrand",
+  "fichier": "jos-montferrand.jpg",
+  "statut": "IA — exception légendes",
+  "source": "miniatures-youtube/ScIpRaVcels-montferrand.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (ScIpRaVcels-montferrand.png) ; couverture Facebook de légende (synthèse avec titre) — exception permise",
+  "taille": 63725
+ },
+ {
+  "page": "legendes",
+  "titre": "La chasse-galerie",
+  "fichier": null,
+  "statut": "aucune couverture retrouvée",
+  "source": null,
+  "cadrage": null,
+  "note": "Aucune couverture de la longue sur le disque. Piste : couverture de la courte (a-poser-chasse-galerie-v3.png, synthèse — exception légendes) ou extraction de la vignette YouTube de la longue (rDH92skWlt4).",
+  "taille": null
+ },
+ {
+  "page": "legendes",
+  "titre": "La chasse-galerie — « Savais-tu que… »",
+  "fichier": "la-chasse-galerie-savais-tu-que.jpg",
+  "statut": "IA — exception légendes",
+  "source": "miniatures-youtube/yLTsIJu9ttA-chasse-galerie.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (yLTsIJu9ttA-chasse-galerie.png) ; couverture Facebook de légende (synthèse avec titre) — exception permise",
+  "taille": 74521
+ },
+ {
+  "page": "legendes",
+  "titre": "La Corriveau",
+  "fichier": null,
+  "statut": "aucune couverture retrouvée",
+  "source": null,
+  "cadrage": null,
+  "note": "Aucune couverture de la longue sur le disque (les longues étaient hors périmètre de l'INVENTAIRE miniatures). Piste : couverture de la courte (a-poser-corriveau-v3.png, synthèse — exception légendes) ou extraction de la vignette YouTube de la longue (WvZbLRT1aKM).",
+  "taille": null
+ },
+ {
+  "page": "legendes",
+  "titre": "La Corriveau — « Savais-tu que… »",
+  "fichier": "la-corriveau-savais-tu-que.jpg",
+  "statut": "IA — exception légendes",
+  "source": "miniatures-youtube/XAzbJz6YrfU-corriveau.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (XAzbJz6YrfU-corriveau.png) ; couverture Facebook de légende (synthèse avec titre) — exception permise",
+  "taille": 72006
+ },
+ {
+  "page": "legendes",
+  "titre": "Maria Chapdelaine",
+  "fichier": "maria-chapdelaine.jpg",
+  "statut": "IA — exception légendes",
+  "source": "production/savais-tu-que/a-poser-maria-chapdelaine.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-maria-chapdelaine.png) ; couverture Facebook de légende (synthèse avec titre) — exception permise",
+  "taille": 64858
+ },
+ {
+  "page": "legendes",
+  "titre": "Maria Chapdelaine — l'histoire (courte)",
+  "fichier": "miniatures-cartes/maria-chapdelaine-l-histoire-courte.jpg",
+  "statut": "IA — exception légendes",
+  "source": "production/maria-chapdelaine/a-poser-maria-chapdelaine-v1.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-maria-chapdelaine-v1.png) ; couverture Facebook de légende (synthèse avec titre) — exception permise",
+  "taille": null
+ },
+ {
+  "page": "legendes",
+  "titre": "Rose Latulipe",
+  "fichier": "rose-latulipe.jpg",
+  "statut": "IA — exception légendes",
+  "source": "production/savais-tu-que/a-poser-rose-latulipe-v2.png",
+  "cadrage": "centré",
+  "note": "Couverture Facebook de la légende (synthèse avec titre)",
+  "taille": 72435
+ },
+ {
+  "page": "legendes",
+  "titre": "Vaisseau fantôme de la baie des Chaleurs",
+  "fichier": "vaisseau-fantome-de-la-baie-des-chaleurs.jpg",
+  "statut": "IA — exception légendes",
+  "source": "image de synthèse (exception légendes) — peinture du vaisseau en flammes, vaisseau entier visible",
+  "cadrage": "remplacée : le vaisseau se voit (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (i9TVxTXXYDM-vaisseau-fantome.png) ; couverture Facebook de légende (synthèse avec titre) — exception permise",
+  "taille": 63091
+ },
+ {
+  "page": "curiosites",
+  "titre": "Arvida, la ville bâtie en 135 jours",
+  "fichier": "arvida-la-ville-batie-en-135-jours.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-arvida.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-arvida.png)",
+  "taille": 87301
+ },
+ {
+  "page": "curiosites",
+  "titre": "CKAC",
+  "fichier": "ckac.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/lvgz8RvEEPQ-ckac.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (lvgz8RvEEPQ-ckac.png)",
+  "taille": 45206
+ },
+ {
+  "page": "curiosites",
+  "titre": "Dupuis Frères",
+  "fichier": "dupuis-freres.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/dupuis-1939.jpg — le magasin en 1939",
+  "cadrage": "cadrage baissé : vitrines et porte (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (_1hOTxNaCsg-dupuis.png)",
+  "taille": 116963
+ },
+ {
+  "page": "curiosites",
+  "titre": "Gagnon, la ville rasée",
+  "fichier": "gagnon-la-ville-rasee.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/lA75MHqxlBQ-gagnon.png",
+  "cadrage": "fenêtre légèrement abaissée : le derrick et la ville entrent, le bandeau de la couverture sort du cadre",
+  "note": "Source : miniatures-youtube (lA75MHqxlBQ-gagnon.png)",
+  "taille": 74655
+ },
+ {
+  "page": "curiosites",
+  "titre": "Jacques Plante",
+  "fichier": "jacques-plante.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/HnhjOlhGUPs-plante.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (HnhjOlhGUPs-plante.png)",
+  "taille": 59735
+ },
+ {
+  "page": "curiosites",
+  "titre": "Jehane Benoît",
+  "fichier": "jehane-benoit.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-jehane-v3.png",
+  "cadrage": "fenêtre relevée : plus du titre du livre de 1963 dans le cadre",
+  "note": "Source : tableau coverFile (a-poser-jehane-v3.png)",
+  "taille": 111304
+ },
+ {
+  "page": "curiosites",
+  "titre": "Joe Malone",
+  "fichier": "joe-malone.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/GRGPsr57lME-malone.png",
+  "cadrage": "fenêtre tout en haut : tête complète (source minuscule 260×325)",
+  "note": "Source : miniatures-youtube (GRGPsr57lME-malone.png)",
+  "taille": 8008
+ },
+ {
+  "page": "curiosites",
+  "titre": "L'iris versicolore",
+  "fichier": "l-iris-versicolore.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-iris.png",
+  "cadrage": "centré",
+  "note": "Couverture composée après l'INVENTAIRE du 26 nov. (miroir Instagram), photo réelle",
+  "taille": 51676
+ },
+ {
+  "page": "curiosites",
+  "titre": "L'Ouimetoscope",
+  "fichier": "l-ouimetoscope.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/ocjY_ueNDnM-ouimetoscope.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (ocjY_ueNDnM-ouimetoscope.png)",
+  "taille": 92980
+ },
+ {
+  "page": "curiosites",
+  "titre": "La biscuiterie Viau",
+  "fichier": "la-biscuiterie-viau.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/aTiMAmL_kuQ-viau.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (aTiMAmL_kuQ-viau.png)",
+  "taille": 116448
+ },
+ {
+  "page": "curiosites",
+  "titre": "La ceinture fléchée",
+  "fichier": "la-ceinture-flechee.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-ceinture-v4.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-ceinture-v4.png)",
+  "taille": 95062
+ },
+ {
+  "page": "curiosites",
+  "titre": "La Gazette de Québec",
+  "fichier": "la-gazette-de-quebec.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-gazette-v3.png",
+  "cadrage": "centré",
+  "note": "Source : production/savais-tu-que/a-poser-gazette-v3.png (version finale posée — le coverFile du tableau, plus ancien, a été écarté)",
+  "taille": 146676
+ },
+ {
+  "page": "curiosites",
+  "titre": "La guignolée",
+  "fichier": "la-guignolee.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/ePGjBSiQM_A-guignolee.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (ePGjBSiQM_A-guignolee.png)",
+  "taille": 61953
+ },
+ {
+  "page": "curiosites",
+  "titre": "La poutine",
+  "fichier": "la-poutine.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/poutine-roy-jucep-assiette.jpg — assiette de poutine (Roy Jucep)",
+  "cadrage": "remplacée : frites visibles (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (7kJPLmB6uHg-poutine.png)",
+  "taille": 63777
+ },
+ {
+  "page": "curiosites",
+  "titre": "La première coupe Stanley",
+  "fichier": "la-premiere-coupe-stanley.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/Tkfu5VOfywA-stanley.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (Tkfu5VOfywA-stanley.png)",
+  "taille": 46975
+ },
+ {
+  "page": "curiosites",
+  "titre": "La tourte voyageuse",
+  "fichier": "la-tourte-voyageuse.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/tourte-audubon-couple.jpg — gravure d'Audubon, domaine public",
+  "cadrage": "recadrée oiseau entier (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (6cgyh5xRCWE-tourte.png)",
+  "taille": 83569
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le beurre d'arachide",
+  "fichier": "le-beurre-d-arachide.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/PO_ApnfD2-g-beurre-d-arachide.png",
+  "cadrage": "fenêtre abaissée : le bloc de texte de la couverture entre entier dans le cadre",
+  "note": "Source : miniatures-youtube (PO_ApnfD2-g-beurre-d-arachide.png)",
+  "taille": 59480
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le bleuet du Lac-Saint-Jean",
+  "fichier": "le-bleuet-du-lac-saint-jean.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/4v1xVQXYD_8-bleuet.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (4v1xVQXYD_8-bleuet.png)",
+  "taille": 89172
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le bouleau jaune",
+  "fichier": "le-bouleau-jaune.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-bouleau.png",
+  "cadrage": "centré",
+  "note": "Couverture composée après l'INVENTAIRE du 26 nov. (miroir Instagram), photo réelle",
+  "taille": 96511
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le harfang des neiges",
+  "fichier": "le-harfang-des-neiges.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-harfang.png",
+  "cadrage": "centré",
+  "note": "Couverture composée après l'INVENTAIRE du 26 nov. (miroir Instagram), photo réelle",
+  "taille": 42430
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le premier match de hockey (1875)",
+  "fichier": "le-premier-match-de-hockey-1875.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/hockey-rink-1893.jpg — patinoire intérieure, joueurs sur la glace, 1893",
+  "cadrage": "remplacée : joueurs visibles (révision 1er déc.)",
+  "note": "Aucune couverture FB d'origine (INVENTAIRE 26 nov.) ; version composée pour le miroir Instagram, photo d'époque",
+  "taille": 63109
+ },
+ {
+  "page": "curiosites",
+  "titre": "Monnaie de cartes à jouer 1685",
+  "fichier": "monnaie-de-cartes-a-jouer-1685.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/LieJ6PZOMz8-monnaie.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (LieJ6PZOMz8-monnaie.png)",
+  "taille": 88380
+ },
+ {
+  "page": "curiosites",
+  "titre": "Premier chemin de fer de 1836",
+  "fichier": "premier-chemin-de-fer-de-1836.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/tareVjUyF3Y-train-1836.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (tareVjUyF3Y-train-1836.png)",
+  "taille": 45266
+ },
+ {
+  "page": "curiosites",
+  "titre": "Steinberg",
+  "fichier": "steinberg.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/fjdWMPMinHQ-steinberg.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (fjdWMPMinHQ-steinberg.png)",
+  "taille": 47467
+ },
+ {
+  "page": "curiosites",
+  "titre": "Yvon Robert",
+  "fichier": "yvon-robert.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/robert-portrait.jpg — portrait d'Yvon Robert",
+  "cadrage": "composée : portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Aucune couverture Facebook (confirmé par l'INVENTAIRE du 26 nov. et le miroir Instagram « à résoudre »). Piste : portrait réel production/savais-tu-que/images/robert-portrait-recadre.jpg, à composer en couverture.",
+  "taille": 27864
+ },
+ {
+  "page": "curiosites",
+  "titre": "Alphonse Desjardins",
+  "fichier": "alphonse-desjardins.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/desjardins-portrait-1913.jpg — domaine public",
+  "cadrage": "portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (4Qd9aBoWUdE-desjardins.png)",
+  "taille": 46072
+ },
+ {
+  "page": "curiosites",
+  "titre": "Alys Robi",
+  "fichier": "alys-robi.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/robi-revoir-paris-1945-hires.jpg — Alys Robi au micro, 1945",
+  "cadrage": "recentrée, épaules visibles (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-robi-v1.png)",
+  "taille": 42653
+ },
+ {
+  "page": "curiosites",
+  "titre": "Anticosti et Henri Menier",
+  "fichier": "anticosti-et-henri-menier.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/vk3XxmMCIDg-anticosti.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (vk3XxmMCIDg-anticosti.png)",
+  "taille": 71527
+ },
+ {
+  "page": "curiosites",
+  "titre": "Baie James",
+  "fichier": "baie-james.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/iWL_0JWsDp4-baie-james.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube/iWL_0JWsDp4-baie-james.png (version finale posée — le coverFile du tableau, plus ancien, a été écarté)",
+  "taille": 50862
+ },
+ {
+  "page": "curiosites",
+  "titre": "Beauharnois",
+  "fichier": "beauharnois.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-beauharnois-epoque.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-beauharnois-epoque.png)",
+  "taille": 37133
+ },
+ {
+  "page": "curiosites",
+  "titre": "Belœil",
+  "fichier": "bel-il.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/7ncuUH3mLTI-beloeil.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (7ncuUH3mLTI-beloeil.png)",
+  "taille": 120770
+ },
+ {
+  "page": "curiosites",
+  "titre": "Bibliothèque Haskell",
+  "fichier": "bibliotheque-haskell.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-haskell-v1.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-haskell-v1.png)",
+  "taille": 60522
+ },
+ {
+  "page": "curiosites",
+  "titre": "Calixa Lavallée",
+  "fichier": "calixa-lavallee.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/lavallee-gravure-1873.jpg — gravure de 1873, domaine public",
+  "cadrage": "recadrée sujet entier (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (4za9SwC8M9U-lavallee.png)",
+  "taille": 90003
+ },
+ {
+  "page": "curiosites",
+  "titre": "Capitaine Bernier",
+  "fichier": "capitaine-bernier.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/bernier-portrait.jpg — Bain News Service, domaine public",
+  "cadrage": "recadrée sujet entier (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (UcMFsI0j_JM-bernier.png)",
+  "taille": 34823
+ },
+ {
+  "page": "curiosites",
+  "titre": "Catelli",
+  "fichier": "catelli.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/catelli-macaroni-sechage-1942.jpg — séchage des pâtes, 1942",
+  "cadrage": "recadrée scène entière (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-catelli-v2.png)",
+  "taille": 44877
+ },
+ {
+  "page": "curiosites",
+  "titre": "Chauveau — le premier premier ministre",
+  "fichier": "chauveau-le-premier-premier-ministre.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-chauveau-v3.png",
+  "cadrage": "fenêtre tout en haut : tête complète",
+  "note": "Couverture v3",
+  "taille": 83993
+ },
+ {
+  "page": "curiosites",
+  "titre": "Châteauguay 1813",
+  "fichier": "chateauguay-1813.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/T6JicJYsmFo-chateauguay.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (T6JicJYsmFo-chateauguay.png)",
+  "taille": 159591
+ },
+ {
+  "page": "curiosites",
+  "titre": "Colisée de Québec",
+  "fichier": "colisee-de-quebec.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-colisee-v6.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-colisee-v6.png)",
+  "taille": 31954
+ },
+ {
+  "page": "curiosites",
+  "titre": "Cordélia Viau",
+  "fichier": "cordelia-viau.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-cordelia-v2.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-cordelia-v2.png)",
+  "taille": 51724
+ },
+ {
+  "page": "curiosites",
+  "titre": "Coulombe boissons",
+  "fichier": "coulombe-boissons.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/coulombe-saint-roch-saint-joseph-1900.jpg — rue Saint-Joseph, Saint-Roch, vers 1900",
+  "cadrage": "recadrée (révision 1er déc.)",
+  "note": "Couverture v3 (emblème Pepsi-Cola, choix consigné)",
+  "taille": 63967
+ },
+ {
+  "page": "memoire",
+  "titre": "Décor d'antan — la place d'Armes",
+  "fichier": "decor-d-antan-la-place-d-armes.jpg",
+  "statut": "archive réelle",
+  "source": "production/cest-ou-ca/a-poser-decor-antan-place-darmes.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-decor-antan-place-darmes.png)",
+  "taille": 106985
+ },
+ {
+  "page": "memoire",
+  "titre": "Décor d'antan — la place Jacques-Cartier",
+  "fichier": "decor-d-antan-la-place-jacques-cartier.jpg",
+  "statut": "archive réelle",
+  "source": "production/cest-ou-ca/images/place-jacques-cartier-1940-poirier-banq.jpg — BAnQ, Conrad Poirier, 1940",
+  "cadrage": "photo entière sur fond flouté : colonne Nelson entière (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-decor-antan-jacques-cartier-v2.png)",
+  "taille": 30786
+ },
+ {
+  "page": "memoire",
+  "titre": "Décor d'antan — la place Royale",
+  "fichier": "decor-d-antan-la-place-royale.jpg",
+  "statut": "archive réelle",
+  "source": "production/cest-ou-ca/images/place-royale-1933-johnston.jpg — la place Royale en 1933",
+  "cadrage": "remplacée : la place au complet (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (azVZqLegZUI-decor-antan-place-royale.png)",
+  "taille": 91734
+ },
+ {
+  "page": "curiosites",
+  "titre": "Emma Albani",
+  "fichier": "emma-albani.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/albani-1899.jpg — portrait de 1899, domaine public",
+  "cadrage": "recadrée sujet entier (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (A7BJWOnnTiI-albani.png)",
+  "taille": 56153
+ },
+ {
+  "page": "curiosites",
+  "titre": "Expo Québec",
+  "fichier": "expo-quebec.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-expo-quebec-v2.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-expo-quebec-v2.png)",
+  "taille": 47826
+ },
+ {
+  "page": "curiosites",
+  "titre": "Forges du Saint-Maurice",
+  "fichier": "forges-du-saint-maurice.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-forges.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-forges.png)",
+  "taille": 139401
+ },
+ {
+  "page": "curiosites",
+  "titre": "Félix Leclerc, le chansonnier",
+  "fichier": "felix-leclerc-le-chansonnier.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/bHHCjZgWySg-felix-leclerc.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (bHHCjZgWySg-felix-leclerc.png)",
+  "taille": 136951
+ },
+ {
+  "page": "curiosites",
+  "titre": "Georges Vézina",
+  "fichier": "georges-vezina.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/z16DcWUGHZA-vezina.png",
+  "cadrage": "fenêtre tout en haut : tête complète avec marge, chandail et sigle CH visibles (le modèle Vézina)",
+  "note": "Source : miniatures-youtube (z16DcWUGHZA-vezina.png)",
+  "taille": 56059
+ },
+ {
+  "page": "curiosites",
+  "titre": "Gérard Côté",
+  "fichier": "gerard-cote.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/cote-arrivee-1940.jpg — arrivée du marathon, 1940",
+  "cadrage": "recadrée sujet entier (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (vJfDIiNxFqM-gerard-cote.png)",
+  "taille": 76697
+ },
+ {
+  "page": "memoire",
+  "titre": "Histoire du Canadien de Montréal, 1909-1979 (longue)",
+  "fichier": "histoire-du-canadien-de-montreal-1909-1979-longue.jpg",
+  "statut": "archive réelle",
+  "source": "production/serie-hockey/images/canadiens-1912-13.jpg — l'équipe des Canadiens 1912-13",
+  "cadrage": "composée (révision 1er déc.)",
+  "note": "Aucune couverture dans production/longue-canadien/ (que les vidéos et l'audio). Piste : récupérer la vignette YouTube de la v2 publiée (Yx-a0TTy22M) ou composer depuis production/serie-hockey/images/canadiens-1912-13.jpg.",
+  "taille": 109888
+ },
+ {
+  "page": "curiosites",
+  "titre": "Howie Morenz",
+  "fichier": "howie-morenz.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/O9Smfo167wE-morenz.png",
+  "cadrage": "fenêtre tout en haut : tête complète",
+  "note": "Source : miniatures-youtube (O9Smfo167wE-morenz.png)",
+  "taille": 31144
+ },
+ {
+  "page": "curiosites",
+  "titre": "Hydro-Québec 1944",
+  "fichier": "hydro-quebec-1944.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-hydro-1944.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-hydro-1944.png)",
+  "taille": 77411
+ },
+ {
+  "page": "curiosites",
+  "titre": "Irma LeVasseur",
+  "fichier": null,
+  "statut": "aucune couverture retrouvée",
+  "source": null,
+  "cadrage": null,
+  "note": "Aucune couverture Facebook (INVENTAIRE 26 nov. ; miroir Instagram « à résoudre » : aucune couverture FB retrouvée). Piste : portrait réel production/savais-tu-que/images/irma-portrait.jpg, à composer en couverture.",
+  "taille": null
+ },
+ {
+  "page": "curiosites",
+  "titre": "Janowski",
+  "fichier": "janowski.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/janowski-portrait.jpg — portrait double (profil et face)",
+  "cadrage": "portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (5tgad8zItmE-janowski.png)",
+  "taille": 46298
+ },
+ {
+  "page": "curiosites",
+  "titre": "Je me souviens",
+  "fichier": "je-me-souviens.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/souviens-armoiries-sculptees.jpg — armoiries du Parlement, devise « Je me souviens » visible",
+  "cadrage": "recadrée écusson entier + devise (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (1ypnFD5aJ8E-je-me-souviens-v3.png)",
+  "taille": 70001
+ },
+ {
+  "page": "curiosites",
+  "titre": "Je me souviens (première version)",
+  "fichier": "je-me-souviens-premiere-version.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/souviens-armoiries-sculptees.jpg — idem",
+  "cadrage": "recadrée écusson entier + devise (révision 1er déc.)",
+  "note": "Attribution par nom de fichier (v1) ; l'INVENTAIRE du 26 nov. ne connaissait pas de couverture FB à la v1 — à confirmer",
+  "taille": 70001
+ },
+ {
+  "page": "curiosites",
+  "titre": "Jean Béliveau",
+  "fichier": "jean-beliveau.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/31-qHL6AhCI-beliveau.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (31-qHL6AhCI-beliveau.png)",
+  "taille": 71452
+ },
+ {
+  "page": "curiosites",
+  "titre": "John Molson",
+  "fichier": "john-molson.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/molson-portrait.jpg — portrait peint, domaine public",
+  "cadrage": "portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Couverture v2",
+  "taille": 20763
+ },
+ {
+  "page": "curiosites",
+  "titre": "L'abbé Delorme",
+  "fichier": "l-abbe-delorme.jpg",
+  "statut": "archive réelle",
+  "source": "gravure d'époque de l'abbé Joseph-Adélard Delorme",
+  "cadrage": "portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Source : production/savais-tu-que/a-poser-delorme-v3.png (version finale posée — le coverFile du tableau, plus ancien, a été écarté)",
+  "taille": 88940
+ },
+ {
+  "page": "curiosites",
+  "titre": "L'Empress of Ireland",
+  "fichier": "l-empress-of-ireland.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/Jmw9gmqlH3I-empress.png",
+  "cadrage": "fenêtre abaissée : moins de ciel, le navire entier dans le cadre",
+  "note": "Source : miniatures-youtube (Jmw9gmqlH3I-empress.png)",
+  "taille": 57675
+ },
+ {
+  "page": "curiosites",
+  "titre": "La Bolduc",
+  "fichier": "la-bolduc.jpg",
+  "statut": "archive réelle",
+  "source": "portrait d'époque de Mary Travers, dite La Bolduc",
+  "cadrage": "portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (sXuxjP8TJAc-bolduc.png)",
+  "taille": 32087
+ },
+ {
+  "page": "curiosites",
+  "titre": "La finale de 1919",
+  "fichier": "la-finale-de-1919.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/Jb4mt2sezDc-finale-1919.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (Jb4mt2sezDc-finale-1919.png)",
+  "taille": 125938
+ },
+ {
+  "page": "curiosites",
+  "titre": "La place d'Armes et ses gratte-ciels",
+  "fichier": "la-place-d-armes-et-ses-gratte-ciels.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/0fdGIVbhOD0-place-darmes.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (0fdGIVbhOD0-place-darmes.png)",
+  "taille": 53925
+ },
+ {
+  "page": "curiosites",
+  "titre": "La Poune",
+  "fichier": "la-poune.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-poune-v2.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-poune-v2.png)",
+  "taille": 37130
+ },
+ {
+  "page": "curiosites",
+  "titre": "La terrasse Dufferin",
+  "fichier": "la-terrasse-dufferin.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-dufferin-v2-epoque.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-dufferin-v2-epoque.png)",
+  "taille": 65520
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le but refusé d'Alain Côté",
+  "fichier": "le-but-refuse-d-alain-cote.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/dzBKM9NO_3E-alain-cote.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (dzBKM9NO_3E-alain-cote.png)",
+  "taille": 64511
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le Canadien de 1909",
+  "fichier": "le-canadien-de-1909.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/l3z0FUo8p-c-canadien-1909.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (l3z0FUo8p-c-canadien-1909.png)",
+  "taille": 85508
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le chemin du Roy",
+  "fichier": "le-chemin-du-roy.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/GOrJgrgUOcc-chemin-du-roy.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (GOrJgrgUOcc-chemin-du-roy.png)",
+  "taille": 55064
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le Château Frontenac",
+  "fichier": "le-chateau-frontenac.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/frontenac-terrasse-1900-banq.jpg — BAnQ, vers 1900, domaine public",
+  "cadrage": "recadrée sujet entier (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (4eL1uiypmsw-frontenac.png)",
+  "taille": 83801
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le curé Labelle",
+  "fichier": "le-cure-labelle.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/2eMWBClkoRg-cure-labelle.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (2eMWBClkoRg-cure-labelle.png)",
+  "taille": 57777
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le fleurdelisé",
+  "fichier": "le-fleurdelise.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/drapeau-closeup.jpg — le fleurdelisé sur la tour du Parlement",
+  "cadrage": "composée (révision 1er déc.)",
+  "note": "Aucune couverture Facebook (INVENTAIRE 26 nov.). Piste : photo source du court — production/savais-tu-que/images/drapeau-carillon-avers-recadre-claire.png — ou image du post Facebook.",
+  "taille": 18862
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le P'tit train du Nord",
+  "fichier": "le-p-tit-train-du-nord.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/ptit-train-vapeur-sainte-marguerite.jpg — le train dans les Laurentides",
+  "cadrage": "recadrée train entier (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-ptit-train-du-nord-v7.png)",
+  "taille": 64320
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le pont de Québec",
+  "fichier": "le-pont-de-quebec.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/i0M8JeSr6xI-pont-de-quebec.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (i0M8JeSr6xI-pont-de-quebec.png)",
+  "taille": 85854
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le pont Victoria",
+  "fichier": "le-pont-victoria.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/b-aSzWa4k4s-pont-victoria.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (b-aSzWa4k4s-pont-victoria.png)",
+  "taille": 87090
+ },
+ {
+  "page": "curiosites",
+  "titre": "Louis Cyr",
+  "fichier": "louis-cyr.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/9StNFb9EcFg-louis-cyr.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (9StNFb9EcFg-louis-cyr.png)",
+  "taille": 70336
+ },
+ {
+  "page": "memoire",
+  "titre": "Madeleine de Verchères",
+  "fichier": "madeleine-de-vercheres.jpg",
+  "statut": "archive réelle",
+  "source": "production/madeleine-vercheres/images/monument-vercheres-jeangagnon.jpg",
+  "cadrage": "fenêtre haute/basse à 2% du haut",
+  "note": "Photo réelle du monument de Verchères — c'est la photo du segment 7, source de l'aperçu miniature de la longue (miniature-s7-apercu.jpg), livrée ici sans ses bandes floutées",
+  "taille": 56536
+ },
+ {
+  "page": "curiosites",
+  "titre": "Magasins Pollack",
+  "fichier": "magasins-pollack.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-pollack-v4-epoque.png",
+  "cadrage": "centré",
+  "note": "Source : production/savais-tu-que/a-poser-pollack-v4-epoque.png (version finale posée — le coverFile du tableau, plus ancien, a été écarté)",
+  "taille": 79615
+ },
+ {
+  "page": "curiosites",
+  "titre": "Manic-5",
+  "fichier": "manic-5.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/manic-barrage.jpg — le barrage Daniel-Johnson vu de loin",
+  "cadrage": "remplacée : barrage reconnaissable (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-manic-5-epoque.png)",
+  "taille": 98927
+ },
+ {
+  "page": "memoire",
+  "titre": "Maurice Richard",
+  "fichier": "maurice-richard.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/UtL2jNcg0fs-maurice-richard.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (UtL2jNcg0fs-maurice-richard.png)",
+  "taille": 41906
+ },
+ {
+  "page": "curiosites",
+  "titre": "Maîtres chez nous",
+  "fichier": "maitres-chez-nous.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-maitres-chez-nous-v2.png",
+  "cadrage": "centré",
+  "note": "Source : production/savais-tu-que/a-poser-maitres-chez-nous-v2.png (version finale posée — le coverFile du tableau, plus ancien, a été écarté)",
+  "taille": 57499
+ },
+ {
+  "page": "memoire",
+  "titre": "Mémoire d'une époque — Dubuc 1916 (longue)",
+  "fichier": "memoire-d-une-epoque-dubuc-1916-longue.jpg",
+  "statut": "archive réelle",
+  "source": "production/film-1916/a-poser-dubuc-longue-16x9-v4.png",
+  "cadrage": "centré (côtés rognés)",
+  "note": "Couverture 16:9 de la longue, v4 (images du film de 1916)",
+  "taille": 79981
+ },
+ {
+  "page": "memoire",
+  "titre": "Mémoire d'une époque — la pulperie de Chicoutimi",
+  "fichier": "la-pulperie-de-chicoutimi.jpg",
+  "statut": "archive réelle",
+  "source": "production/cest-ou-ca/images/pulperie-chicoutimi-banq-p1055.jpg — BAnQ P1055, la pulperie et ses conduites",
+  "cadrage": "composée (révision 1er déc.)",
+  "note": "Aucune couverture composée retrouvée. Piste : photos BAnQ du dossier Décor d'antan — production/cest-ou-ca/images/pulperie-chicoutimi-banq-p1055.jpg (et p1057, 1923 Lemay) — ou image du post Facebook.",
+  "taille": 80636
+ },
+ {
+  "page": "curiosites",
+  "titre": "Naufrages des Îles-de-la-Madeleine",
+  "fichier": "naufrages-des-iles-de-la-madeleine.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-naufrages-iles-madeleine.png",
+  "cadrage": "fenêtre abaissée : le sujet (la structure au bord de l'eau) remonte dans le cadre",
+  "note": "Source : tableau coverFile (a-poser-naufrages-iles-madeleine.png)",
+  "taille": 75990
+ },
+ {
+  "page": "curiosites",
+  "titre": "Olivier Guimond père",
+  "fichier": "olivier-guimond-pere.jpg",
+  "statut": "archive réelle",
+  "source": "portrait d'époque d'Olivier Guimond père (Ti-Zoune)",
+  "cadrage": "portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-guimondpere-v1.png)",
+  "taille": 24678
+ },
+ {
+  "page": "curiosites",
+  "titre": "Or de la Chaudière (Beauce)",
+  "fichier": "or-de-la-chaudiere-beauce.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/orchaudiere-grabill-batee-1889.jpg — prospecteurs à la batée, photo de 1889 (Grabill), domaine public",
+  "cadrage": "remplacée : prospecteurs visibles (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-orchaudiere.png)",
+  "taille": 61071
+ },
+ {
+  "page": "curiosites",
+  "titre": "Phare de Pointe-au-Père",
+  "fichier": "phare-de-pointe-au-pere.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-pointeaupere.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-pointeaupere.png)",
+  "taille": 38349
+ },
+ {
+  "page": "curiosites",
+  "titre": "Robert Nelson",
+  "fichier": "robert-nelson.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/nelson-gravure-1873.jpg — L'Opinion publique, 3 avril 1873, domaine public",
+  "cadrage": "portrait entier sur fond flouté (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-nelson.png)",
+  "taille": 37999
+ },
+ {
+  "page": "curiosites",
+  "titre": "Roncarelli contre Duplessis",
+  "fichier": "roncarelli-contre-duplessis.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-roncarelli-v2.png",
+  "cadrage": "centré",
+  "note": "Couverture v2 avec titre (TEST assumé par Marc-André) — photo réelle",
+  "taille": 42916
+ },
+ {
+  "page": "curiosites",
+  "titre": "Ruée vers l'or de l'Abitibi",
+  "fichier": "ruee-vers-l-or-de-l-abitibi.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-abitibi.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-abitibi.png)",
+  "taille": 69617
+ },
+ {
+  "page": "curiosites",
+  "titre": "Régiment de la Chaudière",
+  "fichier": "regiment-de-la-chaudiere.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/K_EThgTCrvs-chaudiere.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (K_EThgTCrvs-chaudiere.png)",
+  "taille": 83089
+ },
+ {
+  "page": "curiosites",
+  "titre": "Séisme de 1663",
+  "fichier": "seisme-de-1663.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/seisme-glissement-st-alban-1894.jpg — glissement de terrain de Saint-Alban, 1894, domaine public",
+  "cadrage": "remplacée : photo du XIXe siècle (révision 1er déc.)",
+  "note": "Source : tableau coverFile (a-poser-seisme1663-v1.png) ; ATTENTION : photo réelle mais MODERNE (Baie-Saint-Paul sous la neige, vérifiée visuellement) — variantes d'époque disponibles : a-poser-seisme1663-capdiamant1889.png / -riviereouelle1925.png si Marc-André préfère une vraie photo d'époque pour le site",
+  "taille": 90003
+ },
+ {
+  "page": "curiosites",
+  "titre": "Val-Jalbert",
+  "fichier": "val-jalbert.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-val-jalbert.png",
+  "cadrage": "centré",
+  "note": "Source : tableau coverFile (a-poser-val-jalbert.png)",
+  "taille": 49524
+ },
+ {
+  "page": "curiosites",
+  "titre": "Victor Delamarre",
+  "fichier": "victor-delamarre.jpg",
+  "statut": "archive réelle",
+  "source": "photo d'époque de Victor Delamarre soulevant ses poids",
+  "cadrage": "portrait entier sur fond flouté, haltères visibles (révision 1er déc.)",
+  "note": "Source : miniatures-youtube (sb_D4Hlj8Ao-delamarre.png)",
+  "taille": 34618
+ },
+ {
+  "page": "curiosites",
+  "titre": "Émiliana Cyr, la fille de Louis Cyr",
+  "fichier": "emiliana-cyr-la-fille-de-louis-cyr.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/a-poser-emiliana-v2.png",
+  "cadrage": "centré",
+  "note": "Couverture v2",
+  "taille": 26708
+ },
+ {
+  "page": "curiosites",
+  "titre": "Étienne Desmarteau",
+  "fichier": "etienne-desmarteau.jpg",
+  "statut": "archive réelle",
+  "source": "miniatures-youtube/_MP_SdO92ik-desmarteau.png",
+  "cadrage": "centré",
+  "note": "Source : miniatures-youtube (_MP_SdO92ik-desmarteau.png)",
+  "taille": 52315
+ },
+ {
+  "page": "memoire",
+  "titre": "Le film de 1916 au complet — North American Pulp &amp; Paper Companies",
+  "fichier": "le-film-de-1916-au-complet-north-american-pulp-paper-companies.jpg",
+  "statut": "archive réelle",
+  "source": "production/film-1916/a-poser-dubuc-longue-16x9-v4.png",
+  "cadrage": "centré (côtés rognés)",
+  "note": "Même couverture que la longue Dubuc 1916 (même film) — à confirmer",
+  "taille": 79981
+ }
+]
