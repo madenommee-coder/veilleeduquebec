@@ -327,7 +327,7 @@ mark{background:rgba(230,200,122,.4);color:inherit;border-radius:2px;padding:0 .
 <p class="credits">Photographies anciennes : sources indiquées sous chaque récit · Site de La Veillée du Québec — veilleeduquebec.net</p></footer>
 
 <script>
-var pages=['accueil','legendes','curiosites','memoire','ephemerides','voix','proposer','apropos','recherche','references'];
+var pages=['accueil','legendes','curiosites','memoire','ephemerides','voix','proposer','apropos','recherche'];
 function current(){var h=(location.hash||'').split('?')[0].replace('#/','').replace('#','');return pages.indexOf(h)>=0?h:'accueil'}
 function queryParam(){var i=(location.hash||'').indexOf('?');if(i<0)return'';var parts=location.hash.slice(i+1).split('&');for(var j=0;j<parts.length;j++){var kv=parts[j].split('=');if(kv[0]==='q'){try{return decodeURIComponent((kv[1]||'').replace(/\+/g,' '))}catch(e){return kv[1]||''}}}return''}
 function show(){var c=current();pages.forEach(function(p){var el=document.getElementById('page-'+p);if(el)el.classList.toggle('active',p===c)});document.querySelectorAll('[data-nav]').forEach(function(a){a.classList.toggle('actif',a.getAttribute('data-nav')===c)});document.getElementById('mainNav').classList.remove('open');window.scrollTo({top:0,behavior:'instant'});if(c==='recherche'){var q=queryParam();var inp=document.getElementById('searchInput');if(q){inp.value=q;document.getElementById('searchBarInput').value=q}runSearch();setTimeout(function(){inp.focus({preventScroll:true})},60)}}
@@ -485,24 +485,6 @@ document.getElementById('searchInput').addEventListener('input',runSearch);
 document.getElementById('searchBar').addEventListener('submit',function(e){e.preventDefault();var q=document.getElementById('searchBarInput').value.trim();var cible='#/recherche'+(q?'?q='+encodeURIComponent(q):'');if(location.hash===cible){show()}else{location.hash=cible}});
 document.getElementById('searchChips').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;filtreActif=b.getAttribute('data-filtre')||'';this.querySelectorAll('.chip').forEach(function(ch){ch.classList.toggle('actif',ch===b)});runSearch()});
 
-/* ===== RÉFÉRENCES — MOTEUR DE RECHERCHE CONSOLIDÉ.
-   Un seul champ : la même question est distribuée à chaque grande maison,
-   qui garde son propre moteur. Chaque bouton ouvre, dans un nouvel onglet,
-   les résultats de CETTE source pour les mots saisis. ===== */
-function banqCode(q){var s='a:1:{s:5:"terme";s:'+new TextEncoder().encode(q).length+':"'+q+'";}';var bytes=new TextEncoder().encode(s);var bin='';for(var i=0;i<bytes.length;i++){bin+=String.fromCharCode(bytes[i])}return btoa(bin)}
-var SOURCES_EXT=[
-function(q){return 'https://numerique.banq.qc.ca/resultats?code='+banqCode(q)},
-function(q){return 'https://recherche-collection-search.bac-lac.gc.ca/fra/Accueil/RechercheAvancee?DataSource=Archives%7CFonAndCol&SearchIn_1=All&SearchInText_1='+encodeURIComponent(q)+'&num=25&start=0&enviro=prod'},
-function(q){return 'https://www.biographi.ca/fr/recherche?search='+encodeURIComponent(q)},
-function(q){return 'https://www.thecanadianencyclopedia.ca/fr/recherche?query='+encodeURIComponent(q)},
-function(q){return 'https://www.patrimoine-culturel.gouv.qc.ca/rpcq/rechercheMotCle.do?methode=rechercher&motCle='+encodeURIComponent(q)+'&type=REP&reset=1'},
-function(q){return 'https://commons.wikimedia.org/wiki/Special:MediaSearch?query='+encodeURIComponent(q)+'&type=image'}
-];
-function extQuery(){return document.getElementById('extInput').value.trim()}
-function extWarn(){var m=document.getElementById('extMsg');m.textContent='Écrivez d\u2019abord ce que vous cherchez — un nom, un lieu, un événement — puis choisissez une maison.';document.getElementById('extInput').focus()}
-function openExt(i){var q=extQuery();if(!q){extWarn();return}window.open(SOURCES_EXT[i](q),'_blank')}
-document.getElementById('extBtns').addEventListener('click',function(e){var b=e.target.closest('.src-btn');if(!b)return;openExt(parseInt(b.getAttribute('data-ext'),10))});
-document.getElementById('extForm').addEventListener('submit',function(e){e.preventDefault();var q=extQuery();if(!q){extWarn();return}SOURCES_EXT.forEach(function(f,i){setTimeout(function(){window.open(f(q),'_blank')},i*400)});document.getElementById('extMsg').textContent='On ouvre les grandes maisons à la suite pour « '+q+' » — si un onglet manque, votre navigateur en a bloqué : ouvrez les maisons une à une ci-dessus.'});
 show();
 </script>
 <script>document.getElementById('formProposition').addEventListener('submit',function(e){e.preventDefault();var f=e.target,st=document.getElementById('formStatut');st.textContent='Envoi en cours…';var d={};new FormData(f).forEach(function(v,k){d[k]=v});d._subject='Proposition de sujet — La Veillée du Québec';fetch('https://formsubmit.co/ajax/sorex@muse.ai',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;f.reset();st.textContent='Merci ! Votre proposition est bien arrivée à la veillée — elle sera lue avec attention.'}).catch(function(){st.textContent='Oups — l\u2019envoi n\u2019a pas passé. Réessayez dans un moment.'})});</script></body></html>
