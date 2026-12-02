@@ -1058,5 +1058,45 @@
   "cadrage": "centré (côtés rognés)",
   "note": "Même couverture que la longue Dubuc 1916 (même film) — à confirmer",
   "taille": 79981
+ },
+ {
+  "page": "curiosites",
+  "titre": "Les retailles de lames de patin",
+  "fichier": "les-retailles-de-lames-de-patin.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/retailles-patins-hockey-musee-olympique.jpg — paire de patins de hockey des années 1960, Musée olympique de Lausanne (Renhour48, CC0 ; crédit 640)",
+  "cadrage": "recadrée 16/10 : la paire de patins entière, des bottes aux lames (ajout 2 déc. 2026)",
+  "note": "Ajout du 2 déc. 2026 — nouvelles publications au site",
+  "taille": 41120
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le dirigeable R100 à Saint-Hubert",
+  "fichier": "le-dirigeable-r100.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/r100-sainthubert-mccord.jpg — le R100 à son mât d'amarrage de Saint-Hubert, 1930 (Musée McCord Stewart, domaine public ; crédit 668)",
+  "cadrage": "recadrée 16/10 : le dirigeable et son mât entiers, pleine largeur (ajout 2 déc. 2026)",
+  "note": "Ajout du 2 déc. 2026 — nouvelles publications au site",
+  "taille": 41850
+ },
+ {
+  "page": "curiosites",
+  "titre": "La pharmacie Brunet",
+  "fichier": "la-pharmacie-brunet.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/brunet-cartier-2023.jpg — la devanture du 1019, avenue Cartier, au crépuscule (Jeangagnon, CC BY-SA 4.0 ; crédit 659)",
+  "cadrage": "recadrée 16/10 : l'enseigne Brunet et la vitrine entières (ajout 2 déc. 2026)",
+  "note": "Ajout du 2 déc. 2026 — nouvelles publications au site",
+  "taille": 74224
+ },
+ {
+  "page": "curiosites",
+  "titre": "Le Faubourg à Mélasse",
+  "fichier": "le-faubourg-a-melasse.jpg",
+  "statut": "archive réelle",
+  "source": "production/savais-tu-que/images/faubourg-maisons-1960.jpg — maisons du Faubourg à m'lasse vers 1960, rues Wolfe et Dorchester (CC BY 2.0 ; crédit 663)",
+  "cadrage": "recadrée 16/10 : la maison de bois, lucarnes et façade entières (ajout 2 déc. 2026)",
+  "note": "Ajout du 2 déc. 2026 — nouvelles publications au site",
+  "taille": 90302
  }
 ]
